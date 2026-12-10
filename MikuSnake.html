@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Juega Miku Snake, una versión arcade del clásico Snake con temática de Hatsune Miku, controles táctiles y colores personalizables.">
+  <meta name="theme-color" content="#edf9f6">
+  <title>Miku Snake · Arcade</title>
+  <link rel="icon" href="assets/icono.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <img src="assets/icono.png" alt="" width="42" height="42">
+        <span>Miku <strong>Arcade</strong></span>
+      </div>
+      <div class="site-switches">
+        <label class="switch-label" for="mute">
+          <span class="switch-icon" aria-hidden="true">♪</span><span>Silencio</span>
+          <input type="checkbox" role="switch" id="mute">
+          <span class="switch-track" aria-hidden="true"></span>
+        </label>
+        <label class="switch-label" for="dark">
+          <span class="switch-icon" aria-hidden="true">◐</span><span>Modo oscuro</span>
+          <input type="checkbox" role="switch" id="dark">
+          <span class="switch-track" aria-hidden="true"></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell arcade">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/icono.png" alt="" width="1024" height="1024">
+      </div>
+      <div class="hero-copy">
+        <h1 id="title">Miku <span>Snake<span class="title-dot">.</span></span></h1>
+        <p>Come manzanas y supera tu récord.</p>
+      </div>
+    </section>
+
+    <section class="play-panel" aria-label="Partida de Snake">
+      <div class="game-toolbar">
+        <dl class="scoreboard">
+          <div><dt>Puntos</dt><dd id="score">00</dd></div>
+          <div><dt>Récord</dt><dd id="best">00</dd></div>
+        </dl>
+        <div class="game-actions">
+          <button class="tool-button" id="pause" type="button" disabled>
+            <span id="pause-icon" class="pause-icon" aria-hidden="true"></span><span id="pause-label">Pausar</span>
+          </button>
+          <button class="tool-button" id="restart" type="button" disabled>
+            <span class="restart-icon" aria-hidden="true">↻</span><span>Reiniciar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="board" id="board">
+        <canvas id="canvas" width="1000" height="1000" aria-label="Tablero de 20 por 20 casillas"></canvas>
+        <div class="board-overlay" id="overlay">
+          <div class="overlay-card">
+            <span class="overlay-symbol" id="overlay-symbol" aria-hidden="true">♪</span>
+            <h2 id="overlay-title">¿Todo listo?</h2>
+            <p id="overlay-detail">Atrapa las manzanas y esquiva las paredes.</p>
+            <button class="primary-button" id="primary" type="button"><span class="triangle" aria-hidden="true"></span><span id="primary-label">Jugar</span></button>
+          </div>
+        </div>
+      </div>
+      <p class="sr-only" id="announcement" role="status"></p>
+
+      <div class="control-strip">
+        <div class="keyboard-hint">
+          <div class="key-cluster" aria-hidden="true"><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+          <span>Flechas o WASD</span>
+        </div>
+        <div class="keyboard-hint"><kbd>Espacio</kbd><span>Jugar / Pausar</span></div>
+      </div>
+      <div class="touch-controls" role="group" aria-label="Controles de dirección">
+        <p>Flechas, WASD o desliza en el tablero.</p>
+        <button type="button" data-direction="up" aria-label="Arriba">↑</button>
+        <button type="button" data-direction="left" aria-label="Izquierda">←</button>
+        <button type="button" data-direction="down" aria-label="Abajo">↓</button>
+        <button type="button" data-direction="right" aria-label="Derecha">→</button>
+      </div>
+    </section>
+
+    <section class="settings" aria-labelledby="settings-title">
+      <div class="settings-header">
+        <span class="palette-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <h2 id="settings-title">Personaliza tu partida</h2>
+      </div>
+      <div class="color-options">
+        <label class="color-option" for="page-color">
+          <span>Fondo de la página</span><span class="color-value" aria-hidden="true"></span>
+          <input id="page-color" type="color" data-color="page" value="#edf9f6">
+        </label>
+        <label class="color-option" for="background-color">
+          <span>Fondo del tablero</span><span class="color-value" aria-hidden="true"></span>
+          <input id="background-color" type="color" data-color="background" value="#102b32">
+        </label>
+        <label class="color-option" for="body-color">
+          <span>Cuerpo de la serpiente</span><span class="color-value" aria-hidden="true"></span>
+          <input id="body-color" type="color" data-color="body" value="#36ddbc">
+        </label>
+        <label class="color-option" for="head-color">
+          <span>Cabeza de la serpiente</span><span class="color-value" aria-hidden="true"></span>
+          <input id="head-color" type="color" data-color="head" value="#b4ffdf">
+        </label>
+      </div>
+      <button class="reset-button" id="reset-colors" type="button"><span aria-hidden="true">↻</span> Restablecer colores</button>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">Creado por <strong>Manuel Valenzuela</strong></footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "contract": "El juego de Snake es la acción principal desde la primera pantalla. Conserva el tablero de 20 × 20 y el audio del Excel. El título y la ilustración quedan al lado del tablero en escritorio y encima en móvil. Los mandos, el marcador y el panel de colores se adaptan al ancho disponible.",
+  "targetViewports": ["1440x900", "390x844"],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "En Chrome se comprobó el foco visible y la activación de interruptores por teclado, el foco en el tablero al iniciar, los nombres de los botones táctiles y su altura mínima de 44 px. Los estados de partida se anuncian mediante una región de estado. Las capturas se tomaron con movimiento reducido. También se verificó el texto blanco del crédito al elegir un fondo personalizado oscuro."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Se revisó que el tablero quedara cuadrado y sin desbordamiento horizontal en anchos de 320, 390, 768, 901, 1024 y 1440 px. En móvil se probaron los botones de dirección y un deslizamiento táctil en Chrome emulado."
+  },
+  "contentStates": {
+    "loading": { "status": "not-applicable", "reason": "El juego está servido con archivos estáticos y puede empezar mientras el navegador prepara el audio." },
+    "empty": { "status": "pass", "evidence": "Una sesión nueva muestra marcador y récord en cero, la vista previa del tablero y el botón Jugar." },
+    "error": { "status": "pass", "evidence": "Se verificaron fin de partida al chocar con una pared o con el cuerpo, puntuación final y reinicio sin recargar la página." },
+    "partial": { "status": "pass", "evidence": "Un turno se conserva mientras la partida está pausada. Se comprobó que la serpiente se detiene y vuelve a avanzar al continuar." },
+    "success": { "status": "pass", "evidence": "Comer una manzana hace crecer la serpiente y actualiza el marcador y el récord. Llenar el tablero muestra la victoria con 397 puntos. La recarga conserva el récord, el silencio, el modo oscuro y los cuatro colores." },
+    "permission": { "status": "not-applicable", "reason": "La aplicación no solicita permisos y el audio empieza tras una acción del jugador." }
+  },
+  "renderedEvidence": [
+    { "viewport": "1440x900", "artifact": "desktop-light.png", "observation": "Vista clara con el tablero a la izquierda y el título, retrato y ajustes a la derecha." },
+    { "viewport": "390x844", "artifact": "mobile-dark.png", "observation": "Vista oscura con título arriba, mandos táctiles debajo del tablero y ajustes en una sola columna." }
+  ]
+}
