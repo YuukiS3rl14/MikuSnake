@@ -12,6 +12,8 @@ Una versión web del clásico Snake con temática de Hatsune Miku, creada por **
 
 ## Jugar la demo
 
+[![Jugar demo](https://img.shields.io/badge/JUGAR-DEMO-28a745?style=for-the-badge&logo=githubpages&logoColor=white)](https://yuukis3rl14.github.io/MikuSnake/index.html)
+
 ### Abrir con doble clic
 
 Descarga y descomprime el proyecto. Abre la carpeta que contiene `MikuSnake.html` y haz doble clic en `MikuSnake.html` o `index.html`. Ambos abren el mismo juego en el navegador. Mantén junto a los archivos HTML la carpeta `assets/` y los archivos `styles.css` y `game.js`.
