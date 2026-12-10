@@ -26,15 +26,6 @@ py -m http.server 8000 --bind 127.0.0.1
 
 Abre [la demo local](http://127.0.0.1:8000/) en el navegador. Para detener este servidor, presiona `Ctrl+C` en la misma terminal.
 
-## Publicar la demo en GitHub Pages
-
-1. Sube el contenido de la carpeta web a la raíz del repositorio. `index.html`, `MikuSnake.html`, `styles.css`, `game.js`, `.nojekyll` y `assets/` deben quedar al mismo nivel.
-2. En el repositorio, abre **Settings → Pages**. En **Source**, elige **Deploy from a branch**.
-3. Selecciona `main` y `/(root)`, y guarda. Si mantienes el Excel en la raíz y prefieres publicar la web desde una carpeta aparte, coloca esos mismos archivos web en `docs/` y elige `/docs`.
-4. Cuando termine la publicación, abre el enlace que aparece en **Settings → Pages**. La dirección del sitio abre `index.html`, que lleva a `MikuSnake.html`.
-
-[Guía de publicación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
 ## Controles y opciones
 
 | Acción | Control |
